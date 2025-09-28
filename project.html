@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Object, Data Structure and Array Project</title>
+</head>
+<body>
+
+<script>
+var student = {
+    name: "Ali",
+    age: 18,
+    grade: "12th"
+};
+
+document.write("Name: " + student.name + "<br>");
+document.write("Age: " + student.age + "<br>");
+document.write("Grade: " + student.grade + "<br><br>");
+
+var fruits = ["Apple", "Banana", "Mango", "Orange"];
+
+document.write("Whole Array: " + fruits.join(", ") + "<br>"); 
+
+document.write("First Fruit: " + fruits[0] + "<br>");
+document.write("Third Fruit: " + fruits[2] + "<br><br>");
+
+
+fruits.push("Grapes");
+document.write("After push (Grapes): " + fruits.join(", ") + "<br>");
+
+fruits.pop();
+document.write("After pop: " + fruits.join(", ") + "<br>");
+
+for (var i = 0; i < fruits.length; i++) {
+    document.write("Index " + i + " = " + fruits[i] + "<br>");
+}
+
+</script>
+
+</body>
+</html>
